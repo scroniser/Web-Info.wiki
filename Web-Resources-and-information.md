@@ -3,8 +3,17 @@
  - Ensure Google Analytics and/or GTM works as expected on multiple pages with [GA Checker](http://www.gachecker.com/)
  - Chrome plugin for [GA debugging](https://chrome.google.com/webstore/detail/google-analytics-debugger/jnkmfdileelhofjcijamephohjechhna/related)
 
+##UT##
+Infographic about [landing pages & UT](https://www.usertesting.com/blog/2016/12/09/2017-web-design-and-ux-trends/)
+
 ##WordPress Plugins##
 Yeost integration with advance custom fields - [Angry Creative](https://wordpress.org/plugins/acf-content-analysis-for-yoast-seo/)
+
+##SEO##
+Moz tips for an [SEO Audit](https://moz.com/blog/seo-audit-startup-whiteboard-friday)
+
+##Project/Product Management##
+[PM Templates](http://www.projectconnections.com/templates/)
 
 ## Other ##
 Microdata - Research to see if microdata is valuable and whether we should begin using it [schema.org](https://schema.org/docs/gs.html)
