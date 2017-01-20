@@ -14,6 +14,7 @@ Moz tips for an [SEO Audit](https://moz.com/blog/seo-audit-startup-whiteboard-fr
 
 ##Project/Product Management##
 [PM Templates](http://www.projectconnections.com/templates/)
+[Basic PM Info](https://bigseadesign.com/web-design/planning-and-scheming-how-we-start-a-web-design-project/)
 
 ## Other ##
 Microdata - Research to see if microdata is valuable and whether we should begin using it [schema.org](https://schema.org/docs/gs.html)
