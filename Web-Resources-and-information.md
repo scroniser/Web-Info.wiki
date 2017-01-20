@@ -6,6 +6,9 @@
 ##UT##
 Infographic about [landing pages & UT](https://www.usertesting.com/blog/2016/12/09/2017-web-design-and-ux-trends/)
 
+##UX##
+[UX Infographics](http://blog.usabilla.com/10-best-ux-infographics-5/)
+
 ##WordPress Plugins##
 Yeost integration with advance custom fields - [Angry Creative](https://wordpress.org/plugins/acf-content-analysis-for-yoast-seo/)
 
