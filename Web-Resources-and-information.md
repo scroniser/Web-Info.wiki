@@ -13,13 +13,13 @@ Yeost integration with advance custom fields - [Angry Creative](https://wordpres
 Moz tips for an [SEO Audit](https://moz.com/blog/seo-audit-startup-whiteboard-friday)
 
 ##Project/Product Management##
-[PM Templates](http://www.projectconnections.com/templates/)
-[Basic PM Info](https://bigseadesign.com/web-design/planning-and-scheming-how-we-start-a-web-design-project/)
-[PM Stages](http://www.gotomedia.com/downloads/goto_stage.pdf)
-[Work Breakdown Structure](https://engineering.tamu.edu/media/699875/planning-tasks-and-wbs.pdf)
-[Detailed Project Plan](https://www.ciwebgroup.com/website-design-project-plan/)
-[Web Planning from MIT](https://www.dlsweb.rmit.edu.au/toolbox/ecommerce/ddw_respak/ddw_e1/html/ddw_e1_plan.htm)
-[MIT Project Management](https://www.dlsweb.rmit.edu.au/toolbox/ecommerce/map_respak/tocmenu/respak_index.htm)
+- [PM Templates](http://www.projectconnections.com/templates/)
+- [Basic PM Info](https://bigseadesign.com/web-design/planning-and-scheming-how-we-start-a-web-design-project/)
+- [PM Stages](http://www.gotomedia.com/downloads/goto_stage.pdf)
+- [Work Breakdown Structure](https://engineering.tamu.edu/media/699875/planning-tasks-and-wbs.pdf)
+- [Detailed Project Plan](https://www.ciwebgroup.com/website-design-project-plan/)
+- [Web Planning from MIT](https://www.dlsweb.rmit.edu.au/toolbox/ecommerce/ddw_respak/ddw_e1/html/ddw_e1_plan.htm)
+- [MIT Project Management](https://www.dlsweb.rmit.edu.au/toolbox/ecommerce/map_respak/tocmenu/respak_index.htm)
 
 ## Other ##
 Microdata - Research to see if microdata is valuable and whether we should begin using it [schema.org](https://schema.org/docs/gs.html)
