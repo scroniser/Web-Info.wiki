@@ -15,6 +15,9 @@ Yeost integration with advance custom fields - [Angry Creative](https://wordpres
 ##SEO##
 Moz tips for an [SEO Audit](https://moz.com/blog/seo-audit-startup-whiteboard-friday)
 
+##QA##
+- [Viewport Sizes](http://viewportsizes.com/=)
+
 ##Project/Product Management##
 - [PM Templates](http://www.projectconnections.com/templates/)
 - [Basic PM Info](https://bigseadesign.com/web-design/planning-and-scheming-how-we-start-a-web-design-project/)
