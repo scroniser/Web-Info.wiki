@@ -28,5 +28,8 @@ Moz tips for an [SEO Audit](https://moz.com/blog/seo-audit-startup-whiteboard-fr
 - [MIT Project Management](https://www.dlsweb.rmit.edu.au/toolbox/ecommerce/map_respak/tocmenu/respak_index.htm)
 - [Info Graphic](http://le-classeur.com/wp-content/uploads/2016/12/website-development-project-plan-template-lm2bxujt.jpg) for web lifecycle
 
+##  Graphics  ##
+- [Google Icons](https://material.io/icons/#ic_arrow_drop_down_circle)
+
 ## Other ##
 Microdata - Research to see if microdata is valuable and whether we should begin using it [schema.org](https://schema.org/docs/gs.html)
