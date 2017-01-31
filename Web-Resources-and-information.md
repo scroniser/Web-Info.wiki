@@ -30,6 +30,7 @@ Moz tips for an [SEO Audit](https://moz.com/blog/seo-audit-startup-whiteboard-fr
 
 ##  Graphics  ##
 - [Google Icons](https://material.io/icons/#ic_arrow_drop_down_circle)
+- [SVG shapes](http://bennettfeely.com/clippy/)
 
 ## Other ##
 Microdata - Research to see if microdata is valuable and whether we should begin using it [schema.org](https://schema.org/docs/gs.html)
