@@ -1,5 +1,6 @@
 ## CSS ##
-[Shame File](https://csswizardry.com/2013/04/shame-css/)
+- [Shame File](https://csswizardry.com/2013/04/shame-css/)
+- SmashingMagazine [responsive background images](https://www.smashingmagazine.com/2013/07/simple-responsive-images-with-css-background-images/)
 
 ## Google Analytics ##
  - [Block subnet of IP addresses](https://support.google.com/analytics/answer/1034840?hl=en)
