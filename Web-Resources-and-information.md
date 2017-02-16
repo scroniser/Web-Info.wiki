@@ -19,6 +19,7 @@ Bright Ideas for User Experience managers[PDF](http://www.userfocus.co.uk/pdf/Br
 - The Fable of the user-centered designer(pdf)[http://www.userfocus.co.uk/pdf/fable.pdf]
 - (test moderation)[http://www.userfocus.co.uk/pdf/testmoderation.pdf]
 - Justify your roadmap (video)[https://www.uservoice.com/videos/justify-your-roadmap/?JYR=Website]
+- (Responsive Design)[https://thenextweb.com/dd/2015/10/19/10-rules-of-best-practice-for-responsive-design]
 
 
 ##WordPress Plugins##
